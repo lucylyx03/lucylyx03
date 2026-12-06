@@ -6,8 +6,6 @@ MS Applied Data Science student at the University of Chicago, graduating Decembe
 
 #### Projects
 
-Same tag, same colour across projects.
-
 | Project | What it does | Languages and concepts |
 |---|---|---|
 | [Agentic-Voice-to-Voice-AI-Assistant](https://github.com/lucylyx03/Agentic-Voice-to-Voice-AI-Assistant) | A voice shopping assistant for a toy catalog: speech in, an agent that searches the catalog through an MCP server, spoken answer out. I built its evaluation: a 48-case scenario suite (46 pass), a retrieval ablation, and a speech-recognition study (5.1% word error rate). | <img src="https://img.shields.io/badge/Python-454754?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/RAG-C7CBD2?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/AI%20Agents-C7CBD2?style=flat-square" alt="AI Agents" /> <img src="https://img.shields.io/badge/LLM%20Evaluation-C7CBD2?style=flat-square" alt="LLM Evaluation" /> |
