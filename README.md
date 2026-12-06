@@ -45,18 +45,17 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 
 `spaCy` · `scikit-learn` · `Gensim` · `Hugging Face` · `pandas`
 
-## Skills
+## Languages and Tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,r,mysql,pandas,numpy,sklearn,pytorch,matlab,cs,js,aws,azure,gcp,git,github&perline=8" alt="Languages and tools" />
+</p>
+
+<p align="center">
+  <img src="assets/most_used_languages.png" width="460" alt="Most used languages, from most to least used" />
+</p>
+
+## Skills
 
 | Area | Tools and methods |
 |---|---|
