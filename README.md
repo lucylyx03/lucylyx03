@@ -36,4 +36,4 @@ MS Applied Data Science student at the University of Chicago, graduating Decembe
 #### Education
 
 - MS Applied Data Science, University of Chicago (Dec 2026)
-- BA Psychology, New York University (2025)
+- BA Psychology, New York University (May 2025)
