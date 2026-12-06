@@ -22,7 +22,7 @@ I have interned in data science and analytics roles across retail, consulting, c
 ## Featured projects
 
 ### [Agentic Voice-to-Voice Shopping Assistant](https://github.com/lucylyx03/Agentic-Voice-to-Voice-AI-Assistant)
-*Team project (5 people), Applied Generative AI at UChicago. My role: **Evaluation**.*
+*Applied Generative AI at UChicago. My role: **Evaluation**.*
 A voice shopping assistant for a kids' toys catalog: speech in, agentic RAG over a private catalog with an MCP tool server, spoken answer out.
 I built the evaluation: a 48-case scenario suite, a retrieval ablation, ProofAgent runs and a voice WER study.
 
@@ -46,7 +46,6 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 `spaCy` · `scikit-learn` · `Gensim` · `Hugging Face` · `pandas`
 
 ### [NLP-Driven Alpha Generation: Predicting Post-Earnings Stock Moves](https://github.com/lucylyx03/NLP-Alpha-Generation)
-*Team project (4 people), Financial Machine Learning course.*
 Tests whether the language of earnings calls predicts next-day stock moves beyond what the financial statements already show: six LLM-scored NLP signals, Factor Analysis on the financials, a 5-model by 4-feature-group bake-off, and a walk-forward long/short backtest.
 
 | Result | Value |
@@ -58,8 +57,7 @@ Tests whether the language of earnings calls predicts next-day stock moves beyon
 
 `scikit-learn` · `Factor Analysis` · `Random Forest / Boosting / MLP` · `Backtesting` · `pandas`
 
-### [Treasury Yield Curve Risk Framework: Regimes and Tail Events](https://github.com/lucylyx03/Treasury-Yield-Curve-Risk-Framework)
-*Team project, Machine Learning final project (Group 6).*
+### [Treasury Yield Curve Regime and Anomaly Detection](https://github.com/lucylyx03/Treasury-Yield-Curve-Regime-and-Anomaly-Detection)
 Compresses nine U.S. Treasury yields into three systematic drivers with Factor Analysis, then labels each day's market regime with clustering and flags rare stress days with Isolation Forest.
 
 | Result | Value |
