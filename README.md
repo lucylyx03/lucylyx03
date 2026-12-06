@@ -6,7 +6,7 @@ MS Applied Data Science student at the University of Chicago, graduating Decembe
 
 #### Projects
 
-| Project | What it does | Technologies and Methods |
+| Project | What it does | Tools & Methodology |
 |---|---|---|
 | [Agentic-Voice-to-Voice-AI-Assistant](https://github.com/lucylyx03/Agentic-Voice-to-Voice-AI-Assistant) | A voice shopping assistant for a toy catalog: speech in, an agent that searches the catalog through an MCP server, spoken answer out. I built its evaluation: a 48-case scenario suite (46 pass), a retrieval ablation, and a speech-recognition study (5.1% word error rate). | <img src="https://img.shields.io/badge/Python-454754?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/RAG-A9C4BC?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/AI%20Agents-A9C4BC?style=flat-square" alt="AI Agents" /> <img src="https://img.shields.io/badge/LLM%20Evaluation-A9C4BC?style=flat-square" alt="LLM Evaluation" /> |
 | [NLP-AI-Impact-News](https://github.com/lucylyx03/NLP-AI-Impact-News) | Which industries does AI news cover, and how positively? LDA topics over 126K cleaned articles and a fine-tuned RoBERTa sentiment model (81.7% test accuracy). | <img src="https://img.shields.io/badge/Python-454754?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/NLP-9CA0AD?style=flat-square" alt="NLP" /> <img src="https://img.shields.io/badge/Topic%20Modeling-9CA0AD?style=flat-square" alt="Topic Modeling" /> <img src="https://img.shields.io/badge/Sentiment%20Analysis-9CA0AD?style=flat-square" alt="Sentiment Analysis" /> |
