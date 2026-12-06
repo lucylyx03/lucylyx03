@@ -35,6 +35,5 @@ MS Applied Data Science student at the University of Chicago, graduating Decembe
 
 #### Education
 
-MS Applied Data Science, University of Chicago (Dec 2026)<br>BA Psychology, New York University (2025)
-
-[LinkedIn](https://www.linkedin.com/in/yanxilu2003/)
+- MS Applied Data Science, University of Chicago (Dec 2026)
+- BA Psychology, New York University (2025)
