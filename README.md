@@ -80,6 +80,6 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 - **University of Chicago**: MS in Applied Data Science, expected December 2026 (GPA 3.90)
 - **New York University**: BA in Psychology, May 2025 (GPA 3.72)
 
-## Let's connec
+## Let's connect
 
 I am looking for data science and analytics roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/yanxilu2003/).
