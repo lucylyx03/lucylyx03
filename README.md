@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yanxi (Lucy) Lu 👋
+# Hi, I'm Yanxi (Lucy) Lu
 
 ### Data Science · Analytics · Applied AI
 
@@ -13,15 +13,15 @@ MS in Applied Data Science at the **University of Chicago** · BA at **New York 
 
 ---
 
-## 👩‍💻 About me
+## About me
 
 I turn messy data into decisions. My work sits between **analytics and applied AI**: cleaning and modeling data,
 evaluating LLM agents and retrieval systems, and explaining what the numbers mean to non-technical people.
 I have interned in data science and analytics roles across retail, consulting, consumer tech and AI companies.
 
-## 🚀 Featured projects
+## Featured projects
 
-### 🎙️ [Agentic Voice-to-Voice Shopping Assistant](https://github.com/lucylyx03/Agentic-Voice-to-Voice-AI-Assistant)
+### [Agentic Voice-to-Voice Shopping Assistant](https://github.com/lucylyx03/Agentic-Voice-to-Voice-AI-Assistant)
 *Team project (5 people), Applied Generative AI at UChicago. My role: **Evaluation**.*
 A voice shopping assistant for a kids' toys catalog: speech in, agentic RAG over a private catalog with an MCP tool server, spoken answer out.
 I built the evaluation: a 48-case scenario suite, a retrieval ablation, ProofAgent runs and a voice WER study.
@@ -34,7 +34,7 @@ I built the evaluation: a 48-case scenario suite, a retrieval ablation, ProofAge
 
 `LangGraph` · `RAG` · `MCP` · `ElevenLabs` · `ProofAgent` · `Python`
 
-### 📰 [Who Gets Disrupted by AI? An NLP Pipeline on 200K News Articles](https://github.com/lucylyx03/nlp-ai-impact-news)
+### [Who Gets Disrupted by AI? An NLP Pipeline on 200K News Articles](https://github.com/lucylyx03/nlp-ai-impact-news)
 End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned **RoBERTa** sentiment model, used to study which industries AI coverage is most positive or negative about.
 
 | Result | Value |
@@ -45,7 +45,7 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 
 `spaCy` · `scikit-learn` · `Gensim` · `Hugging Face` · `pandas`
 
-## 🧰 Skills
+## Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
@@ -66,7 +66,7 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 | Analytics and BI | EDA, KPI development, forecasting, customer segmentation, Tableau, Power BI, Looker |
 | Applied AI | Generative AI, RAG, AI agents, LLM evaluation |
 
-## 💼 Experience
+## Experience
 
 | Role | Company | When |
 |---|---|---|
@@ -76,11 +76,11 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 | Data Analyst Intern | Apple (Beats by Dr. Dre) | Summer 2024 |
 | Business Analytics Intern | MathZoos | 2023 – 2024 |
 
-## 🎓 Education
+## Education
 
 - **University of Chicago**: MS in Applied Data Science, expected December 2026 (GPA 3.90)
 - **New York University**: BA in Psychology, May 2025 (GPA 3.72)
 
-## 📫 Let's connect
+## Let's connec
 
 I am looking for data science and analytics roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/yanxilu2003/).
