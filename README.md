@@ -17,16 +17,11 @@ non-technical people.
 
 #### Experience
 
-- **AutoZone** (Data Scientist Intern, summer 2026) · an operational risk dashboard that predicts injury rates across
-  13 distribution centers, backed by a SQL ETL pipeline and a logistic regression model.
-- **INNOVA AI TECH** (Data Science Intern, 2025) · credit card fraud detection with XGBoost and rule-based filters,
-  plus a Power BI dashboard of real-time fraud scores.
-- **Beryl Consulting Group** (Data Analytics & AI Automated Reporting Intern, 2024 to 2025) · a Python ETL pipeline
-  for financial filings and KPIs, A/B-tested forecasting assumptions, and a Tableau KPI dashboard.
-- **Apple, Beats by Dr. Dre** (Data Analyst Intern, summer 2024) · marketing ROI analysis, K-Means customer
-  segmentation and a geo-split A/B test, with a Tableau dashboard.
-- **MathZoos** (Business Analyst Intern, 2023 to 2024) · funnel analysis, a SQL ETL pipeline and logistic regression
-  intent scores, with a Tableau funnel dashboard.
+- **AutoZone** · Data Scientist Intern · Jun 2026 to Aug 2026<br>Built an operational risk dashboard that predicts injury rates across 13 distribution centers, with a SQL ETL pipeline and a logistic regression model.
+- **INNOVA AI TECH** · Data Science Intern · Jan 2025 to Sep 2025<br>Built a credit card fraud detection model (XGBoost and rule-based filters) and a Power BI dashboard of real-time fraud scores.
+- **Beryl Consulting Group** · Data Analytics & AI Automated Reporting Intern · Nov 2024 to Aug 2025<br>Built a Python ETL pipeline for financial filings and KPIs, A/B-tested forecasting assumptions, and made a Tableau KPI dashboard.
+- **Apple, Beats by Dr. Dre** · Data Analyst Intern · Jul 2024 to Sep 2024<br>Analyzed marketing ROI, segmented customers with K-Means, validated it with a geo-split A/B test, and built a Tableau dashboard.
+- **MathZoos** · Business Analyst Intern · Sep 2023 to May 2024<br>Analyzed funnel drop-off, built a SQL ETL pipeline and a logistic regression intent-score model, and made a Tableau funnel dashboard.
 
 #### Tools
 
