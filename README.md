@@ -45,6 +45,19 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 
 `spaCy` · `scikit-learn` · `Gensim` · `Hugging Face` · `pandas`
 
+### [NLP-Driven Alpha Generation: Predicting Post-Earnings Stock Moves](https://github.com/lucylyx03/nlp-alpha-generation)
+*Team project (4 people), Financial Machine Learning at UChicago.*
+Tests whether the language of earnings calls predicts next-day stock moves beyond what the financial statements already show: six LLM-scored NLP signals, Factor Analysis on the financials, a 5-model by 4-feature-group bake-off, and a walk-forward long/short backtest.
+
+| Result | Value |
+|---|---|
+| Data | 3,444 earnings events, 498 S&P 500 companies |
+| Best model (MLP, all features), out-of-sample | AUC **0.528**, accuracy 0.531 |
+| Walk-forward backtest | Sharpe **0.61**, cumulative return +2.56%, max drawdown -1.90% |
+| Takeaway | A small real edge, consistent with an efficient market. No transaction costs, so not a standalone strategy |
+
+`scikit-learn` · `Factor Analysis` · `Random Forest / Boosting / MLP` · `Backtesting` · `pandas`
+
 ## Skills
 
 #### Languages
@@ -149,8 +162,8 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 
 ## Education
 
-- **University of Chicago**: MS in Applied Data Science, expected December 2026 (GPA 3.90)
-- **New York University**: BA in Psychology, May 2025 (GPA 3.72)
+- **University of Chicago**: MS in Applied Data Science, expected December 2026
+- **New York University**: BA in Psychology, May 2025
 
 ## Let's connect
 
