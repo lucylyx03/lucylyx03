@@ -58,6 +58,18 @@ Tests whether the language of earnings calls predicts next-day stock moves beyon
 
 `scikit-learn` · `Factor Analysis` · `Random Forest / Boosting / MLP` · `Backtesting` · `pandas`
 
+### [Treasury Yield Curve Risk Framework: Regimes and Tail Events](https://github.com/lucylyx03/Treasury-Yield-Curve-Risk-Framework)
+*Team project, Machine Learning final project (Group 6).*
+Compresses nine U.S. Treasury yields into three systematic drivers with Factor Analysis, then labels each day's market regime with clustering and flags rare stress days with Isolation Forest.
+
+| Result | Value |
+|---|---|
+| Data | Daily Treasury yields 2010 to 2024 (FRED), 9 maturities |
+| Three factors | 69.8% of the variance, tested out of sample on 2020 to 2024 |
+| Regimes and tail events | 4 market regimes; 26% of high-stress-regime days flagged as tail events |
+
+`Factor Analysis` · `Agglomerative Clustering` · `Isolation Forest` · `scikit-learn` · `pandas`
+
 ## Skills
 
 #### Languages
