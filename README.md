@@ -37,6 +37,6 @@ Same tag, same colour across projects.
 
 #### Education
 
-MS Applied Data Science, University of Chicago (Dec 2026) · BA Psychology, New York University (2025)
+MS Applied Data Science, University of Chicago (Dec 2026)<br>BA Psychology, New York University (2025)
 
 [LinkedIn](https://www.linkedin.com/in/yanxilu2003/)
