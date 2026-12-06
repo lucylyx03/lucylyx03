@@ -34,7 +34,7 @@ I built the evaluation: a 48-case scenario suite, a retrieval ablation, ProofAge
 
 `LangGraph` · `RAG` · `MCP` · `ElevenLabs` · `ProofAgent` · `Python`
 
-### [Who Gets Disrupted by AI? An NLP Pipeline on 200K News Articles](https://github.com/lucylyx03/nlp-ai-impact-news)
+### [Who Gets Disrupted by AI? An NLP Pipeline on 200K News Articles](https://github.com/lucylyx03/NLP-AI-Impact-News)
 End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned **RoBERTa** sentiment model, used to study which industries AI coverage is most positive or negative about.
 
 | Result | Value |
@@ -45,7 +45,7 @@ End-to-end NLP: cleaning, LDA topic modeling, entity extraction and a fine-tuned
 
 `spaCy` · `scikit-learn` · `Gensim` · `Hugging Face` · `pandas`
 
-### [NLP-Driven Alpha Generation: Predicting Post-Earnings Stock Moves](https://github.com/lucylyx03/nlp-alpha-generation)
+### [NLP-Driven Alpha Generation: Predicting Post-Earnings Stock Moves](https://github.com/lucylyx03/NLP-Alpha-Generation)
 *Team project (4 people), Financial Machine Learning course.*
 Tests whether the language of earnings calls predicts next-day stock moves beyond what the financial statements already show: six LLM-scored NLP signals, Factor Analysis on the financials, a 5-model by 4-feature-group bake-off, and a walk-forward long/short backtest.
 
